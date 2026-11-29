@@ -1,0 +1,13 @@
+# Source data stays local: the DEM is ~115 MB (too big for GitHub) and the GPS
+# tracks are third-party data. See the README to rebuild public/data.
+data/*
+!data/BasemapExtent.txt
+
+# Reference images from other people's work
+inspo/
+
+node_modules/
+dist/
+*.log
+.DS_Store
+__pycache__/

@@ -1,0 +1,358 @@
+{
+  "extent": {
+    "x": 299401.0,
+    "y": 5252412.0,
+    "width": 4770.5,
+    "height": 5745.5
+  },
+  "terrain": {
+    "file": "terrain.bin",
+    "cols": 1193,
+    "rows": 1436,
+    "scale": 0.018954734615897372,
+    "offset": 736.1563665548014,
+    "minElevation": 737.4361073091028,
+    "maxElevation": 1976.039164139484,
+    "normalMap": "terrain_normal.webp",
+    "aoMap": "terrain_ao.png"
+  },
+  "traces": {
+    "file": "traces.bin",
+    "stride": 4,
+    "count": 90532
+  },
+  "startTime": "2025-06-15T10:15:01",
+  "duration": 3840.0,
+  "athletes": [
+    {
+      "id": 0,
+      "name": "Bei Yu",
+      "bib": "P11",
+      "nationality": "CHN",
+      "start": 0,
+      "count": 3213,
+      "tStart": 0.0,
+      "tEnd": 3221.0
+    },
+    {
+      "id": 1,
+      "name": "Rémi Bourdelle",
+      "bib": "P18",
+      "nationality": "FRA",
+      "start": 3213,
+      "count": 3098,
+      "tStart": 0.0,
+      "tEnd": 3106.0
+    },
+    {
+      "id": 2,
+      "name": "Christian Schugg",
+      "bib": "P22",
+      "nationality": "GER",
+      "start": 6311,
+      "count": 2297,
+      "tStart": 0.0,
+      "tEnd": 2309.0
+    },
+    {
+      "id": 3,
+      "name": "Nicola Heiniger",
+      "bib": "P32",
+      "nationality": "SUI",
+      "start": 8608,
+      "count": 2289,
+      "tStart": 0.0,
+      "tEnd": 2300.0
+    },
+    {
+      "id": 4,
+      "name": "Nicola Donini",
+      "bib": "P25",
+      "nationality": "ITA",
+      "start": 10897,
+      "count": 3075,
+      "tStart": 0.0,
+      "tEnd": 3114.0
+    },
+    {
+      "id": 5,
+      "name": "Lars Meerstetter",
+      "bib": "P33",
+      "nationality": "SUI",
+      "start": 13972,
+      "count": 2281,
+      "tStart": 0.0,
+      "tEnd": 2285.0
+    },
+    {
+      "id": 6,
+      "name": "Benedikt Dornauer",
+      "bib": "P4",
+      "nationality": "AUT",
+      "start": 16253,
+      "count": 3078,
+      "tStart": 0.0,
+      "tEnd": 3110.0
+    },
+    {
+      "id": 7,
+      "name": "Patrick Harvey-Collard",
+      "bib": "P10",
+      "nationality": "CAN",
+      "start": 19331,
+      "count": 3079,
+      "tStart": 0.0,
+      "tEnd": 3109.0
+    },
+    {
+      "id": 8,
+      "name": "Christian Maurer",
+      "bib": "P30",
+      "nationality": "SUI",
+      "start": 22410,
+      "count": 2239,
+      "tStart": 0.0,
+      "tEnd": 2238.0
+    },
+    {
+      "id": 9,
+      "name": "Gabriel Jansen Rabello",
+      "bib": "P8",
+      "nationality": "BRA",
+      "start": 24649,
+      "count": 3105,
+      "tStart": 0.0,
+      "tEnd": 3104.0
+    },
+    {
+      "id": 10,
+      "name": "Ondrej Prochazka",
+      "bib": "P12",
+      "nationality": "CZE",
+      "start": 27754,
+      "count": 3070,
+      "tStart": 0.0,
+      "tEnd": 3117.0
+    },
+    {
+      "id": 11,
+      "name": "Juraj Koreň",
+      "bib": "P34",
+      "nationality": "SVK",
+      "start": 30824,
+      "count": 3065,
+      "tStart": 0.0,
+      "tEnd": 3120.0
+    },
+    {
+      "id": 12,
+      "name": "Damien Lacaze",
+      "bib": "P14",
+      "nationality": "FRA",
+      "start": 33889,
+      "count": 2282,
+      "tStart": 0.0,
+      "tEnd": 2281.0
+    },
+    {
+      "id": 13,
+      "name": "Tim Alongi",
+      "bib": "P16",
+      "nationality": "FRA",
+      "start": 36171,
+      "count": 2279,
+      "tStart": 0.0,
+      "tEnd": 2278.0
+    },
+    {
+      "id": 14,
+      "name": "Hugo Alvarez Chamoreau",
+      "bib": "P27",
+      "nationality": "MEX",
+      "start": 38450,
+      "count": 3104,
+      "tStart": 0.0,
+      "tEnd": 3256.0
+    },
+    {
+      "id": 15,
+      "name": "Erlend Ukvitne",
+      "bib": "P29",
+      "nationality": "NOR",
+      "start": 41554,
+      "count": 3201,
+      "tStart": 0.0,
+      "tEnd": 3204.0
+    },
+    {
+      "id": 16,
+      "name": "Thomas Friedrich",
+      "bib": "P3",
+      "nationality": "AUT",
+      "start": 44755,
+      "count": 2278,
+      "tStart": 0.0,
+      "tEnd": 2287.0
+    },
+    {
+      "id": 17,
+      "name": "Jean de Biolley",
+      "bib": "P7",
+      "nationality": "BEL",
+      "start": 47033,
+      "count": 2283,
+      "tStart": 0.0,
+      "tEnd": 2282.0
+    },
+    {
+      "id": 18,
+      "name": "James Elliott",
+      "bib": "P9",
+      "nationality": "CAN",
+      "start": 49316,
+      "count": 3110,
+      "tStart": 0.0,
+      "tEnd": 3271.0
+    },
+    {
+      "id": 19,
+      "name": "Maxime Pinot",
+      "bib": "P15",
+      "nationality": "FRA",
+      "start": 52426,
+      "count": 2507,
+      "tStart": 0.0,
+      "tEnd": 2506.0
+    },
+    {
+      "id": 20,
+      "name": "Mattin Iñiguez",
+      "bib": "P13",
+      "nationality": "ESP",
+      "start": 54933,
+      "count": 2945,
+      "tStart": 0.0,
+      "tEnd": 2944.0
+    },
+    {
+      "id": 21,
+      "name": "Markus Anders",
+      "bib": "P19",
+      "nationality": "GER",
+      "start": 57878,
+      "count": 2294,
+      "tStart": 0.0,
+      "tEnd": 2297.0
+    },
+    {
+      "id": 22,
+      "name": "Patrick von Känel",
+      "bib": "P31",
+      "nationality": "SUI",
+      "start": 60172,
+      "count": 2281,
+      "tStart": 0.0,
+      "tEnd": 2280.0
+    },
+    {
+      "id": 23,
+      "name": "Jared Scheid",
+      "bib": "P35",
+      "nationality": "USA",
+      "start": 62453,
+      "count": 3061,
+      "tStart": 0.0,
+      "tEnd": 3118.0
+    },
+    {
+      "id": 24,
+      "name": "Tanguy Renaud-Goud",
+      "bib": "P17",
+      "nationality": "FRA",
+      "start": 65514,
+      "count": 2282,
+      "tStart": 0.0,
+      "tEnd": 2286.0
+    },
+    {
+      "id": 25,
+      "name": "Simon Oberrauner",
+      "bib": "P2",
+      "nationality": "AUT",
+      "start": 67796,
+      "count": 2280,
+      "tStart": 0.0,
+      "tEnd": 2281.0
+    },
+    {
+      "id": 26,
+      "name": "Davide Sassudelli",
+      "bib": "P26",
+      "nationality": "ITA",
+      "start": 70076,
+      "count": 2293,
+      "tStart": 0.0,
+      "tEnd": 2304.0
+    },
+    {
+      "id": 27,
+      "name": "Tobias Grossrubatscher",
+      "bib": "P24",
+      "nationality": "ITA",
+      "start": 72369,
+      "count": 2278,
+      "tStart": 0.0,
+      "tEnd": 2284.0
+    },
+    {
+      "id": 28,
+      "name": "Sebrand Warren",
+      "bib": "P28",
+      "nationality": "NED",
+      "start": 74647,
+      "count": 3101,
+      "tStart": 0.0,
+      "tEnd": 3259.0
+    },
+    {
+      "id": 29,
+      "name": "Shane Tighe",
+      "bib": "P1",
+      "nationality": "AUS",
+      "start": 77748,
+      "count": 2288,
+      "tStart": 0.0,
+      "tEnd": 2296.0
+    },
+    {
+      "id": 30,
+      "name": "Celine Lorenz",
+      "bib": "P20",
+      "nationality": "GER",
+      "start": 80036,
+      "count": 3678,
+      "tStart": 0.0,
+      "tEnd": 3677.0
+    },
+    {
+      "id": 31,
+      "name": "Aaron Durogati",
+      "bib": "P23",
+      "nationality": "ITA",
+      "start": 83714,
+      "count": 2977,
+      "tStart": 0.0,
+      "tEnd": 2976.0
+    },
+    {
+      "id": 32,
+      "name": "Samuel Tanner",
+      "bib": "P5",
+      "nationality": "AUT",
+      "start": 86691,
+      "count": 3841,
+      "tStart": 0.0,
+      "tEnd": 3840.0
+    }
+  ]
+}
