@@ -53,7 +53,7 @@ export const CONFIG = {
   startAzimuth: 126,            // degrees, 0 = looking north
 
   // Depth of field — focus = terrain at screen centre; strength follows camera tilt
-  dofStrength: 4.3,              // aperture, x1e-5
+  dofStrength: 4.3,            // blur per unit of relative distance from focus
   dofMaxBlur: 0.012,           // max blur radius, fraction of screen
   dofAutofocusRadius: 0.12,    // focus on traces this close to centre (fraction of half screen height; 0 = off)
   dofFocusSpeed: 11,            // how quickly focus eases to a new distance
