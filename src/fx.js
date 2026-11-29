@@ -130,17 +130,21 @@ const motionBlurShader = {
   `,
 };
 
-// Visible trace point closest to screen centre, within `radius` (fraction of half the
-// screen height). Returns its view depth, or null. Points behind `maxDepth` (i.e. hidden
-// by the terrain at the centre) are ignored.
+// Trace point to focus on: within `radius` of screen centre (fraction of half the screen
+// height), drawn already, and still visibly bright (younger than CONFIG.fadeTime, so the
+// faint permanent trace never takes focus). Fresher points win over closer-but-older ones.
+// Returns its view depth, or null. Points behind `maxDepth` (hidden by the terrain at the
+// centre) are ignored.
 function findTraceFocus(traces, time, vp, aspect, radius, maxDepth) {
   const e = vp.elements;
   const ve = CONFIG.verticalExaggeration;
   const r2max = radius * radius;
-  let best = r2max;
+  const fade = CONFIG.fadeTime;
+  let best = Infinity;
   let bestDepth = null;
   for (let i = 0; i < traces.length; i += 4) {
-    if (traces[i + 3] > time) continue;
+    const age = time - traces[i + 3];
+    if (age < 0 || age > fade) continue;
     const x = traces[i];
     const y = traces[i + 1] * ve;
     const z = traces[i + 2];
@@ -149,22 +153,35 @@ function findTraceFocus(traces, time, vp, aspect, radius, maxDepth) {
     const nx = ((e[0] * x + e[4] * y + e[8] * z + e[12]) / w) * aspect;
     const ny = (e[1] * x + e[5] * y + e[9] * z + e[13]) / w;
     const d2 = nx * nx + ny * ny;
-    if (d2 < best) {
-      best = d2;
+    if (d2 > r2max) continue;
+    // Additive age penalty: a fully faded point at dead centre scores the same as a fresh
+    // one at the edge of the radius, so moving athletes pull focus from old trail
+    const score = d2 + r2max * (age / fade);
+    if (score < best) {
+      best = score;
       bestDepth = w;
     }
   }
   return bestDepth;
 }
 
+// dofStrength slider units -> relative-blur aperture
+const DOF_APERTURE_SCALE = 0.003;
+
 export function createCameraFx(scene, camera, terrain, hidden, traces) {
   const depth = new DepthPrepass(scene, camera, hidden);
 
+  // three's bokeh blurs by depth difference in metres, which makes the blur depend on zoom
+  // and grow huge across a tilted landscape. Use relative distance instead, like a lens:
+  // blur ∝ |focus − depth| / depth.
+  const BOKEH_ABS = 'float factor = ( focus + viewZ );';
+  if (!BokehShader.fragmentShader.includes(BOKEH_ABS)) throw new Error('BokehShader changed: update fx.js');
   const bokehMat = new THREE.ShaderMaterial({
     defines: { ...BokehShader.defines },
     uniforms: THREE.UniformsUtils.clone(BokehShader.uniforms),
     vertexShader: BokehShader.vertexShader,
-    fragmentShader: BokehShader.fragmentShader,
+    fragmentShader: BokehShader.fragmentShader.replace(
+      BOKEH_ABS, 'float factor = ( focus + viewZ ) / max( -viewZ, 1.0 );'),
   });
   bokehMat.uniforms.tDepth.value = depth.target.texture;
   const bokeh = new FullScreenPass(bokehMat);
@@ -217,7 +234,7 @@ export function createCameraFx(scene, camera, terrain, hidden, traces) {
     }
     const bu = bokehMat.uniforms;
     bu.focus.value = focus;
-    bu.aperture.value = CONFIG.dofStrength * 1e-5 * dofAmount;
+    bu.aperture.value = CONFIG.dofStrength * DOF_APERTURE_SCALE * dofAmount;
     bu.maxblur.value = CONFIG.dofMaxBlur * dofAmount;
     bu.nearClip.value = camera.near;
     bu.farClip.value = camera.far;
